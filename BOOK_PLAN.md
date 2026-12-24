@@ -29,9 +29,9 @@ Start with a failure a user would notice. Show the conversation, the observable 
 
 ## Milestones
 
-**This commit:** README, book plan, and Chapter 1. Documentation only.
+**Published:** README, book plan, Chapter 1, and the [runnable refund lab](labs/01-refund-agent/README.md).
 
-**Next:** Add the refund lab with a baseline and an intentionally broken variant. Verify that a clean checkout can run both, that the baseline passes, and that the broken version fails for the documented reasons.
+**Next:** Write Chapter 2 around the lab’s six cases. Show how to add a new fixture for approval tied to the correct order but the wrong amount.
 
 **Then:** Add trace and dataset exercises. Introduce [AgentEvals](https://github.com/langchain-ai/agentevals), [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai), and [τ-bench](https://arxiv.org/abs/2406.12045) when each solves a problem the reader has already encountered. Cover [Microsoft Foundry](https://learn.microsoft.com/azure/foundry/concepts/evaluation-overview) and [LangSmith](https://docs.langchain.com/langsmith/evaluation-types) after the local workflow is clear.
 
