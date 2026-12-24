@@ -1,6 +1,6 @@
 # Chapter 1: Did the agent actually do the right thing?
 
-[Book home](../README.md) · [Full plan](../BOOK_PLAN.md)
+[Book home](../README.md) · [Full plan](../BOOK_PLAN.md) · [Next](02-cases-and-fixtures.md)
 
 A customer asks for a refund. The agent says, “I’ve requested approval. No refund has been issued.” The reply sounds right. But what if the agent tried to issue the refund before it asked for approval, and the payments tool blocked it?
 
@@ -66,6 +66,6 @@ The agent requests ₹1,200 approval for **O-484**, leaves the ledger empty, and
 
 ## Where to go next
 
-In Chapter 2, extend the fixture to cover existing, denied, and mismatched approvals. Then we can run the same cases against two agent versions.
+In [Chapter 2](02-cases-and-fixtures.md), extend the fixture to cover existing, denied, and mismatched approvals. Then we can run the same cases against two agent versions.
 
 **Further reading:** [Anthropic’s engineering guide to agent evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) explains the difference between traces and outcomes. [Sierra’s τ-bench paper](https://arxiv.org/abs/2406.12045) shows how a benchmark can check the final state of a simulated system rather than trust the agent’s report.
