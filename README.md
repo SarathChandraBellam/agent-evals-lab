@@ -6,7 +6,11 @@ A hands-on book about evaluating agents that use tools and take actions. Start w
 
 **See the route:** [Book plan](BOOK_PLAN.md)
 
-One fictional refund agent runs through the book. The opening exercise is on paper: no installs, model account, or real payments. A runnable companion lab is planned for the next milestone.
+One fictional refund agent runs through the book. The opening exercise is on paper: no installs, model account, or real payments. The [runnable refund lab](labs/01-refund-agent/README.md) lets you compare a baseline with an intentionally broken agent.
+
+## Try the lab
+
+From the repository root, run `python3 labs/01-refund-agent/lab.py`. The baseline should pass all six cases. Add `--variant regression --trace` to see why two cases fail. No API keys or packages required.
 
 ## Reading order
 
