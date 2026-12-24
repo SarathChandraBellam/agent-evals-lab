@@ -66,6 +66,8 @@ The agent requests ₹1,200 approval for **O-484**, leaves the ledger empty, and
 
 ## Where to go next
 
+Try the [runnable refund lab](../labs/01-refund-agent/README.md) to reproduce these checks with a test ledger and actual tool events.
+
 In Chapter 2, extend the fixture to cover existing, denied, and mismatched approvals. Then we can run the same cases against two agent versions.
 
 **Further reading:** [Anthropic’s engineering guide to agent evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) explains the difference between traces and outcomes. [Sierra’s τ-bench paper](https://arxiv.org/abs/2406.12045) shows how a benchmark can check the final state of a simulated system rather than trust the agent’s report.
