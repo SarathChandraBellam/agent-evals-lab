@@ -23,17 +23,15 @@ Start with a failure a user would notice. Show the conversation, the observable 
 
 ## Repository layout
 
-- `chapters/`: numbered chapters with exercises and answers.
-- `labs/` (planned): small, runnable fixtures, agents, and graders. Core labs will work without credentials.
-- `references/` (planned): annotated primary sources and repo reading notes. Distinguish an eval runner, a benchmark, and a hosted platform.
+- [Chapters](README.md#read-the-book): eight readings, exercises, and worked answers.
+- [Refund lab](labs/01-refund-agent/README.md): deterministic state and trace checks.
+- [Booking lab](labs/02-booking-agent/README.md): independent calendar and action checks.
+- [Source guide](references/README.md): annotated primary sources, open-source repos, and managed platforms.
+- [Repository check](scripts/check.py): runs both labs and their intentional regressions, unit tests, and local link checks.
 
-## Milestones
+## Complete learning route
 
-**Published:** README, book plan, Chapter 1, and the [runnable refund lab](labs/01-refund-agent/README.md).
-
-**Next:** Write Chapter 2 around the lab’s six cases. Show how to add a new fixture for approval tied to the correct order but the wrong amount.
-
-**Then:** Add trace and dataset exercises. Introduce [AgentEvals](https://github.com/langchain-ai/agentevals), [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai), and [τ-bench](https://arxiv.org/abs/2406.12045) when each solves a problem the reader has already encountered. Cover [Microsoft Foundry](https://learn.microsoft.com/azure/foundry/concepts/evaluation-overview) and [LangSmith](https://docs.langchain.com/langsmith/evaluation-types) after the local workflow is clear.
+Read Chapters 1–3 and run the refund lab. Work through Chapters 4–7 to design a dataset and release gate. Use Chapter 8 and the booking lab for your own capstone. The labs deliberately avoid paid services; connect a real agent only after you can explain what the fake tools and graders are verifying.
 
 ## Editorial guardrails
 
